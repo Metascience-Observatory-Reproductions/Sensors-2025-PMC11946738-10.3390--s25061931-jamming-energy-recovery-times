@@ -1,0 +1,19 @@
+figure,panel,plotted,marks_measured,file_values,reproduced_cells_agreeing,other_cells_agreeing,tolerance,note
+2,Energy-BLE-simple,"bars 1-170 (Energy (J), BLE)",169,207,167 of 167,2 of 2,±0.0133,"rows 171-207 are not plotted; 1 bars hidden under an x-axis tick mark, not measured"
+2,Energy-BLE-mit,"bars 1-170 (Energy (J), BLE)",169,207,157 of 157,12 of 12,±0.0132,"rows 171-207 are not plotted; 1 bars hidden under an x-axis tick mark, not measured"
+4,Resilience-BLE-simple,"bars 1-170 (Resilience (s), BLE)",170,207,170 of 170,0 of 0,±0.2,rows 171-207 are not plotted
+4,Resilience-BLE-mit,"bars 1-170 (Resilience (s), BLE)",170,207,169 of 169,1 of 1,±0.203,rows 171-207 are not plotted
+5,Energy-Lora-simple,"bars 1-170 (Energy (J), LoRa)",170,207,159 of 159,11 of 11,±0.0129,rows 171-207 are not plotted; 12 bars cut at the axis top
+5,Energy-Lora-mit,"bars 1-170 (Energy (J), LoRa)",170,207,162 of 162,8 of 8,±0.0128,rows 171-207 are not plotted
+7,Resilience-Lora-simple,"bars 1-170 (Resilience (s), LoRa)",170,207,170 of 170,0 of 0,±0.203,rows 171-207 are not plotted
+7,Resilience-Lora-mit,"bars 1-170 (Resilience (s), LoRa)",170,207,166 of 166,4 of 4,±0.203,rows 171-207 are not plotted
+8,Energy-BLE-Lora-simple,"bars 1-170 (Energy (J), BLE-LoRa)",169,207,152 of 152,17 of 17,±0.0129,"rows 171-207 are not plotted; 1 bars hidden under an x-axis tick mark, not measured"
+8,Energy-BLE-Lora-mit,"bars 1-170 (Energy (J), BLE-LoRa)",167,207,156 of 156,11 of 11,±0.0129,"rows 171-207 are not plotted; 3 bars hidden under an x-axis tick mark, not measured"
+10,Resilience-BLE-Lora-simple,"bars 1-170 (Resilience (s), BLE-LoRa)",170,207,166 of 166,4 of 4,±0.195,rows 171-207 are not plotted
+10,Resilience-BLE-Lora-mit,"bars 1-170 (Resilience (s), BLE-LoRa)",170,207,170 of 170,0 of 0,±0.195,rows 171-207 are not plotted
+11,Energy-BLE-mit,"box: quartiles, median, whisker ends (energy, J)",5,207,,,±0.00193,"5 of 5 statistics agree; upper whisker = row 126 (0.4919), not reproduced"
+11,Energy-Lora-mit,"box: quartiles, median, whisker ends (energy, J)",5,207,,,±0.00193,"5 of 5 statistics agree; upper whisker = row 72 (0.4393), not reproduced"
+11,Energy-BLE-Lora-mit,"box: quartiles, median, whisker ends (energy, J)",5,207,,,±0.00193,"5 of 5 statistics agree; upper whisker = row 9 (0.2915), not reproduced"
+12,Energy-BLE-mit,"histogram, probability density",10,207,,,±0.0804,10 of 10 bins agree; bins of width 0.05 J from 0; 7 values above 0.3 J (0 reproduced)
+12,Energy-Lora-mit,"histogram, probability density",10,207,,,±0.0811,10 of 10 bins agree; bins of width 0.05 J from 0; 6 values above 0.3 J (0 reproduced)
+12,Energy-BLE-Lora-mit,"histogram, probability density",10,207,,,±0.0804,10 of 10 bins agree; bins of width 0.03 J from 0; 11 values above 0.21 J (0 reproduced)
